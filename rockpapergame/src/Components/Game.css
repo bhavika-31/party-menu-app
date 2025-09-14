@@ -1,0 +1,114 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #f8f9fa;
+  color: #343a40;
+  text-align: center;
+}
+
+/* Main Game Container */
+.game-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Buttons Container */
+.images-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+/* Individual Button Styles */
+.button-li-container {
+  list-style: none;
+}
+
+.button-image {
+  border: none;
+  background: none;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.2s;
+}
+
+.button-image:hover {
+  transform: scale(1.1);
+}
+
+.image-item {
+  width: 100px;
+  height: 100px;
+}
+
+/* Result Container */
+.result-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.choice-container {
+  margin-bottom: 20px;
+}
+
+.choice-container p {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.choice-container img {
+  width: 120px;
+  height: 120px;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+}
+
+/* Result Text */
+.result-message {
+  font-size: 24px;
+  font-weight: bold;
+  color: #495057;
+  margin-bottom: 20px;
+}
+
+/* Play Again Button */
+.play-again-button {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.play-again-button:hover {
+  background-color: #0056b3;
+}
+
+/* Popup Styles */
+.popup-container {
+  margin: 20px 0;
+}
+
+.popup-button {
+  font-size: 16px;
+  padding: 8px 16px;
+  background-color: #6c757d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.popup-button:hover {
+  background-color: #5a6268;
+}

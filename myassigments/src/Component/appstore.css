@@ -1,0 +1,19 @@
+.tab-con {
+  display: flex;
+  list-style: none;
+}
+.entireapp {
+  display: flex;
+  justify-content: center;
+}
+.img1 {
+  height: 30px;
+  width: 30px;
+}
+.tab-con1 {
+  display: flex;
+}
+.search-icon {
+  width: 24px;
+  height: 24px;
+}
